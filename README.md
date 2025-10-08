@@ -1,4 +1,4 @@
-# 🏙️ Airbnb Data Analysis Project — New York City  
+# 🏙️ Air BNB Hotel Booking Analysis Project 
 
 ## 📘 Project Overview  
 This project analyzes the **Airbnb Open Data for New York City** to gain meaningful insights into the short-term rental market. The analysis involves **data cleaning, exploratory data analysis (EDA), and visualization** to understand patterns in **listings, pricing, host behavior, and review trends**.  
